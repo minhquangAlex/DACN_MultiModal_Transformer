@@ -29,8 +29,6 @@ var/
 
 # Data
 data/raw/
-data/minimize/
-data/processed/
 
 # Models
 outputs/models/*.pth
